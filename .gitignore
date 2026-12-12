@@ -1,0 +1,29 @@
+# CubeIDE workspace and build output
+/.cubeide-workspace/
+/Debug/
+/Release/*
+# Inputs used by app/tests/verify.ps1
+!/Release/objects.list
+!/Release/Core/
+/Release/Core/*
+!/Release/Core/Src/
+/Release/Core/Src/*
+!/Release/Core/Src/subdir.mk
+/build-app-checks/
+/simulator/build/
+/tmp/
+/output/
+**/Backup/
+*.bak
+__pycache__/
+*.pyc
+*.log
+*.exe
+*.pdb
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+Thumbs.db
